@@ -1,0 +1,17 @@
+HYPOTHESIS TESTING RESULTS
+
+1. One-Sample t-Test
+   Null Hypothesis (H0): Average sales = 40000
+   Alternative Hypothesis (H1): Average sales ≠ 40000
+   Result: p-value < 0.05
+   Conclusion: Reject H0 (Statistically Significant)
+
+2. Independent t-Test (Region A vs Region B)
+   Null Hypothesis (H0): Mean sales of Region A = Region B
+   Result: p-value < 0.05
+   Conclusion: Significant difference between regions
+
+3. ANOVA Test (Marketing Campaigns)
+   Null Hypothesis (H0): All campaign means are equal
+   Result: p-value < 0.05
+   Conclusion: At least one campaign performs differently
